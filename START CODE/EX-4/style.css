@@ -1,0 +1,41 @@
+
+.container{
+    width: 600px;
+    height: 800px;
+    border: 2px solid blue;
+    text-align: center;
+    background-color: rgb(223, 199, 218);
+    margin: auto;
+
+}
+.photo{
+    text-align: center;
+}
+.photo img{
+    border-radius: 50%;
+    margin-top: 70px;
+    width: 150px;
+    height: 150px;
+}
+.Menu{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.menu .menu-1 h3{
+    line-height:25px ;
+    font-size: medium;
+    font-weight: 100;
+    
+}
+.star{
+    margin-top: 60px;
+}
+button{
+    border:2px solid gray;
+    background-color: aliceblue;
+    border-radius: 50px;
+    margin-top: 50px;
+    width: 180px;
+    height: 60px;
+}

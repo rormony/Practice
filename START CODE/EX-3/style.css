@@ -1,0 +1,14 @@
+/* TODO */
+button{
+    background-color: rgb(225, 102, 195);
+    border: 2px solid palevioletred;
+    border-radius: 7px;
+    width: 80px;
+    height: 30px;
+    color: azure;
+}
+button:hover{
+    cursor: pointer;
+    background-color: rgb(186, 76, 142);
+    border:solid rgb(76, 7, 52)
+}
